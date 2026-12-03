@@ -10,7 +10,7 @@ class TestRoot:
         response = client.get("/")
         data = response.json()
         assert response.status_code == 200
-        assert data["message"] == "企业级智能知识库项目已启动"
+        assert data["message"] == "Agent Workbench 已启动"
         assert response.headers["Content-Type"] == "application/json"
         assert "message" in data
         assert isinstance(data["message"], str)
@@ -21,7 +21,7 @@ class TestHealth:
         response = client.get("/health")
         data = response.json()
         assert response.status_code == 200
-        assert data == {"status": "ok", "service": "enterprise_rag_agent"}
+        assert data == {"status": "ok", "service": "agent_workbench"}
         assert response.headers["Content-Type"] == "application/json"
         assert "status" in data
         assert "service" in data
