@@ -1,6 +1,6 @@
-# Agent Workbench
+# Echo
 
-面向 A 端编排与 C 端使用的智能体双端工作台，目标覆盖数据治理、检索与 Rerank、评测、可信问答、工具调用、文件生成和 Multi-Agent 任务编排。
+Echo 是面向 A 端编排与 C 端使用的智能体双端工作台，目标覆盖数据治理、检索与 Rerank、评测、可信问答、工具调用、文件生成和 Multi-Agent 任务编排。
 
 项目当前处于持续开发阶段。已完成基础 RAG 闭环、动态 Top-K 和本地 Rerank 离线评测；数据中台、评测中台、在线 Agent 和 Multi-Agent 仍在演进。
 
@@ -118,7 +118,7 @@ next_chunk_id
 ## 项目结构
 
 ```text
-agent_workbench/
+echo_workbench/
 ├── retrieval_policy.py      # 动态Top-K证据筛选策略
 ├── main.py                    # FastAPI 接口
 ├── config.py                  # 环境配置

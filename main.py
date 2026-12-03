@@ -24,7 +24,7 @@ from document_store import (
     add_document_alias,
 )
 
-app = FastAPI(title="Agent Workbench - 智能体双端工作台", version="0.2.0")
+app = FastAPI(title="Echo - 智能体双端工作台", version="0.2.0")
 
 
 DATA_DIR = Path(__file__).resolve().parent / "data"
@@ -39,13 +39,13 @@ class ChatRequest(BaseModel):
 
 @app.get("/", summary="服务首页，确认服务正常运行")
 def root():
-    return {"message": "Agent Workbench 已启动"}
+    return {"message": "Echo 已启动"}
 
 
 @app.get("/health", summary="健康检查接口，监控服务存活状态")
 def health():
     # 返回健康状态和服务名称
-    return {"status": "ok", "service": "agent_workbench"}
+    return {"status": "ok", "service": "echo"}
 
 
 @app.post("/chat", summary="调用DeekSeek大模型回答用户问题")
